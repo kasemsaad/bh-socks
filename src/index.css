@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom RTL Styles */
+[dir="rtl"] .text-right {
+  text-align: left;
+}
+[dir="rtl"] .text-left {
+  text-align: right;
+}
+[dir="rtl"] .space-x-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+.react-tel-input .form-control {
+  display: block;
+  width: 100%;
+  padding: .375rem .75rem !important;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1 !important;
+  color: var(--bs-body-color);
+  appearance: none;
+  background-color:transparent !important;
+  background-clip: padding-box;
+  border: none !important;
+  border-radius: var(--bs-border-radius);
+  transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+.react-tel-input .flag-dropdown {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  padding: 0;
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: none !important;
+}
+.react-tel-input .selected-flag .flag {
+  position: absolute;
+  top: 50%;
+  margin-top: -5px;
+  margin-inline-start: 18px;
+}
+.react-tel-input .form-control:focus {
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  /* border-color: #86b7fe; */
+  outline: 0;
+  box-shadow: none !important;
+}

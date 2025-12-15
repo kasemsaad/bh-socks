@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="%LANG%">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+    <meta name="description" content="%DESCRIPTION%" />
+    <meta name="keywords" content="%KEYWORDS%" />
+    <meta name="author" content="Your Name" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="%OG_TITLE%" />
+    <meta property="og:description" content="%OG_DESCRIPTION%" />
+    <meta property="og:image" content="%PUBLIC_URL%/logo-icon.ico" />
+    <meta property="og:url" content="https://yourwebsite.com" />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="%TWITTER_TITLE%" />
+    <meta name="twitter:description" content="%TWITTER_DESCRIPTION%" />
+    <meta name="twitter:image" content="%PUBLIC_URL%/twitter-image.png" />
+
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo-icon.ico" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <link rel="icon" href="%PUBLIC_URL%/logo-icon.ico" />
+
+    <title>bh-socks</title>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

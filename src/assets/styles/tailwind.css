@@ -1,0 +1,9 @@
+.text-right {
+    text-align: right;
+  }
+  .text-left {
+    text-align: left;
+  }
+  .space-x-reverse > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 1;
+  }
